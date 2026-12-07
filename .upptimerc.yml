@@ -17,6 +17,8 @@ sites:
     url: https://n8n.trinum.xyz/healthz
   - name: Rapido Pack Valencia
     url: https://rapidopackvalencia.es
+  - name: Rapido Pack SaaS
+    url: https://rapidopack.es
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
